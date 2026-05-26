@@ -1,0 +1,8 @@
+{
+  "name": "GoldPulse",
+  "description": "Premium live gold price tracking platform with real-time analysis, alerts, calculators, and financial insights for the modern investor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
